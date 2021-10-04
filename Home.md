@@ -5,3 +5,5 @@ This is the future place, where you'll be able to find all the informations you 
 Install Guide
 
 Recipes
+
+[Crops](https://github.com/BTW-Community/SocksCrops/wiki/Crops)
