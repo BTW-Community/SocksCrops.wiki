@@ -1,5 +1,5 @@
 {| class="wikitable" align="right"
-!colspan="4"|Hemp
+!colspan="3"|Hemp
 |-
 |colspan="3" align="center"|
 <img src="https://sargunster.com/btw/images/9/99/ItemHemp.png" alt="Hemp">
@@ -35,3 +35,33 @@ If only the top part is harvested using [[Shears]], the plant does not need to b
 Hemp is flammable and may catch fire in a [http://minecraft.gamepedia.com/Thunderstorm thunderstorm].
 
 [[https://sargunster.com/btw/images/9/94/HempGrowthStates.png]]
+
+== Crafting ==
+
+{| class="wikitable"
+!colspan="1"|Name
+!colspan="1"|Ingredients
+!colspan="5"|Input » Output
+|-
+| Axle
+| Wooden Plank or Wooden Moulding, Rope
+|
+{|
+|
+{| class="wikitable" border="3"
+|  <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
+|  <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
+|  <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
+|-
+| <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
+| <img src="https://sargunster.com/btw/images/e/e8/Grid_Rope.png">
+| <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
+|-
+|  <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
+|  <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
+|  <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
+|}
+|>>
+| <img src="https://sargunster.com/btw/images/b/b5/Grid_Axle.png">
+|} 
+|}
