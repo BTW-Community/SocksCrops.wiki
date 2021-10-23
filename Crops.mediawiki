@@ -1,4 +1,4 @@
-{| class="wikitable" align="right"
+{| class="wikitable" align="center"
 !colspan="3"|Hemp
 |-
 |colspan="3" align="center"|
