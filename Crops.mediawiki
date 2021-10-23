@@ -1,0 +1,36 @@
+{| class="wikitable" align="right"
+!colspan="4"|Hemp
+|-
+|colspan="3" align="center"|
+<img src="https://sargunster.com/btw/images/9/99/ItemHemp.png" alt="Hemp">
+|-
+|colspan="1"|'''Type'''
+|''Raw material''
+|-
+|colspan="1"|'''Stackable'''
+|''Yes (64)''
+|-
+|colspan="1"|'''ID'''
+|''0000''
+|}
+Hemp is a crop that may be planted like [http://minecraft.gamepedia.com/Wheat wheat]. The tough fibrous stem of the hemp plant can be ground into [[Hemp Fiber]]s using a [[Mill Stone]], and those fibers can then be fashioned into [[rope]], [[fabric]], and other items.
+
+=== Growing Hemp ===
+
+Hemp is grown from [[Hemp Seed]]s which are planted similarly to those of [http://minecraft.gamepedia.com/Wheat wheat]. However, for hemp to grow a number of requirements must be met:
+
+* It will only grow under the following light sources:
+** Direct access to [http://minecraft.gamepedia.com/Sun#Sunlight sunlight] (The hemp crop must be able to see the sky but does not require lighting at night time if growing outdoors).
+** A powered [[Light Block]] two blocks above.
+* It will only grow on [http://minecraft.gamepedia.com/Farmland#Hydrated_farmland_tiles hydrated soil] or a [[Planter]], and will die if soil loses [http://minecraft.gamepedia.com/Farmland#Hydrated_farmland_tiles hydration].
+* Hemp growth can be accelerated by [http://sargunster.com/btw/index.php?title=Hardcore_Bone bonemeal].
+
+A hemp plant will grow to be up to two blocks tall in four to six days, depending on lighting conditions. Both parts of the hemp plant will yield a Hemp item and possibly [[Hemp Seed]]s.
+
+If only the top part is harvested using [[Shears]], the plant does not need to be replanted (similarly to [http://minecraft.gamepedia.com/Sugar_Canes sugar canes]). The top part of a hemp plant will regrow in approximately two days if the bottom is left intact. Note that if the top part is harvested without Shears, '''the entire plant will be destroyed'''.
+
+[http://minecraft.gamepedia.com/Farmland#Hydrated_farmland_tiles Farmland] on which hemp is grown may be trampled by [http://minecraft.gamepedia.com/Mobs mobs] or players. This causes any hemp growing in the trampled square to be destroyed; however, this problem can be averted by growing hemp in a [[Planter]].
+
+Hemp is flammable and may catch fire in a [http://minecraft.gamepedia.com/Thunderstorm thunderstorm].
+
+[[https://sargunster.com/btw/images/9/94/HempGrowthStates.png]]
