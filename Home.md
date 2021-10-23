@@ -6,7 +6,6 @@ _(**TODO**:Add a better flavor intro)_
 
 Here you'll be able to find all the information you need about Sock's Crops. If not, let Sockthing know or why not try add it yourself?
 
-# Features
 ## [Nutrition](https://github.com/BTW-Community/SocksCrops/wiki/Nutrition)
 Dirt has Nutrition now:
 
