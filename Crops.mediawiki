@@ -62,6 +62,9 @@ Hemp is flammable and may catch fire in a [http://minecraft.gamepedia.com/Thunde
 |  <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
 |}
 |>>
+| 
+{| class="wikitable" border="3"
 | <img src="https://sargunster.com/btw/images/b/b5/Grid_Axle.png">
+|}
 |} 
 |}
