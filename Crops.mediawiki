@@ -13,9 +13,10 @@
 |colspan="1"|'''ID'''
 |''0000''
 |}
+
 Hemp is a crop that may be planted like [http://minecraft.gamepedia.com/Wheat wheat]. The tough fibrous stem of the hemp plant can be ground into [[Hemp Fiber]]s using a [[Mill Stone]], and those fibers can then be fashioned into [[rope]], [[fabric]], and other items.
 
-=== Growing Hemp ===
+== Growing Hemp ==
 
 Hemp is grown from [[Hemp Seed]]s which are planted similarly to those of [http://minecraft.gamepedia.com/Wheat wheat]. However, for hemp to grow a number of requirements must be met:
 
