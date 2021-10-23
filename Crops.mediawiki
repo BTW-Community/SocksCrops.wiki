@@ -61,10 +61,31 @@ Hemp is flammable and may catch fire in a [http://minecraft.gamepedia.com/Thunde
 |  <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
 |  <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
 |}
-|>>
+|<img src="https://sargunster.com/btw/images/8/86/Grid_layout_Arrow_%28small%29.png">
 | 
 {| class="wikitable" border="3"
 | <img src="https://sargunster.com/btw/images/b/b5/Grid_Axle.png">
 |}
 |} 
+
+|-
+| Axle
+| Wooden Plank or Wooden Moulding, Rope
+|
+{|
+|
+{| class="wikitable" border="3"
+|  <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
+|  <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
+|-
+| <img src="https://sargunster.com/btw/images/0/06/Grid_Wooden_Moulding.png">
+| <img src="https://sargunster.com/btw/images/e/e8/Grid_Rope.png">
+|}
+|<img src="https://sargunster.com/btw/images/8/86/Grid_layout_Arrow_%28small%29.png">
+| 
+{| class="wikitable" border="3"
+| <img src="https://sargunster.com/btw/images/b/b5/Grid_Axle.png">
+|}
+|} 
+
 |}
