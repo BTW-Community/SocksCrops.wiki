@@ -12,10 +12,10 @@ Maybe there is a way to regenerate your depleted dirt?
 
 _Short Desc here..._
 
-## Hügel Kultur (Hill Culture)
+## [Hügel Kultur (Hill Culture)](https://github.com/BTW-Community/SocksCrops/wiki/Hill_Culture)
 Inspired by hill culture farmland adjacent to stumps can now keep their hydration, even if no water is near.
 
-## Rope
+## [Rope](https://github.com/BTW-Community/SocksCrops/wiki/Rope)
 You can now connect rope between two fences
 
 ## [Crops](https://github.com/BTW-Community/SocksCrops/wiki/Crops)
