@@ -1,9 +1,8 @@
+== Grass, Dirt & Loose Dirt ==
 {| class="wikitable" align="center"
-!colspan="5"|Nutrition
+!colspan="5"|Grass, Dirt & Loose Dirt
 |-
 |
-|colspan="1" align="center"|
-<img src="https://sargunster.com/btw/images/9/99/ItemHemp.png" alt="Hemp">
 |colspan="1" align="center"|
 <img src="https://sargunster.com/btw/images/9/99/ItemHemp.png" alt="Hemp">
 |colspan="1" align="center"|
@@ -13,9 +12,8 @@
 |-
 |colspan="1"|'''Block'''
 !colspan="1"|''Grass''
-!colspan="1"|''Grass''
-!colspan="1"|''Grass''
-!colspan="1"|''Grass''
+!colspan="1"|''Dirt''
+!colspan="1"|''Loose Dirt''
 |-
 |colspan="1"|'''Stackable'''
 !colspan="4"|''Yes (64)''
@@ -24,5 +22,85 @@
 !colspan="1"|''2500''
 !colspan="1"|''2500''
 !colspan="1"|''2500''
+|}
+
+Dirt and it's respective blocks have a new propety: Nutrition.
+There are 4 different Stages, from full to nearly empty.
+
+The Dirt and Grass you find all around are full of Nutrition.
+
+If Grass has a low Nutrition Level it will try to regain some during the Night.
+
+== Farmland ==
+{| class="wikitable" align="center"
+!colspan="5"|Farmland
+|-
+|
+|colspan="1" align="center"|
+<img src="https://sargunster.com/btw/images/9/99/ItemHemp.png" alt="Hemp">
+|colspan="1" align="center"|
+<img src="https://sargunster.com/btw/images/9/99/ItemHemp.png" alt="Hemp">
+|colspan="1" align="center"|
+<img src="https://sargunster.com/btw/images/9/99/ItemHemp.png" alt="Hemp">
+|-
+|
+!colspan="1"|'''Empty'''
+!colspan="1"|''Fertilized''
+!colspan="1"|''Dunged''
+|-
+|colspan="1"|'''Text'''
+!colspan="4"|''Desc''
+|-
+|colspan="1"|'''ID'''
+!colspan="1"|''2500''
+!colspan="1"|''2500''
 !colspan="1"|''2500''
 |}
+
+In order to get farmland hoe your Grass or Dirt Block like usually. The Farmland will inherit the Nutrition Stage of the Dirt or Grass block hoed.
+
+Every time a plant grows fully the farmland goes down one Nutrition Level. Each Level will decrease the plant growth.Tthe lower the level, the lower the Growth Chance. You can still apply bone meal to boost the growth (See table below for exact numbers).
+
+When the farmland reaches Level 0 plant growth will be very slow. It is recommended to let your farmland be empty and allow weeds to take over the farmland and let the grass spread to regain Nutrition over time.
+
+{|
+! Nutrition
+! Growth Mulitplier
+! Fertilized
+|-
+| 100%
+| align="center" | 1.0 
+| align="center" | 2.0 
+|-
+| 75%
+| align="center" | 0.75 
+| align="center" | 1.5
+|-
+| 50%
+| align="center" | 0.5 
+| align="center" | 1.0
+|-
+| 25%
+| align="center" | 0.25 
+| align="center" | 0.5
+|}
+
+== Coarse Dirt==
+{| class="wikitable" align="center"
+!colspan="3"|Coarse Dirt
+|-
+|colspan="3" align="center"|
+<img src="https://sargunster.com/btw/images/9/99/ItemHemp.png" alt="Hemp">
+|-
+|colspan="1"|'''Type'''
+|''Raw material''
+|-
+|colspan="1"|'''Stackable'''
+|''Yes (64)''
+|-
+|colspan="1"|'''ID'''
+|''2500''
+|}
+
+Coarse Dirt and it's Loose variant are new Dirt types that cannot be grown over by Grass.
+Also Coarse Dirt does '''NOT''' have any Nutrition. It is concidered dead. You cannot hoe this into farmland either. You will get Coarse Dirt Piles when you break Dirt which isn't at full Nutrition. Use these piles to craft Loose Coarse Dirt. In order to get the non-gravity Coarse Dirt use a packer as you would normally to get non-gravity Dirt.
