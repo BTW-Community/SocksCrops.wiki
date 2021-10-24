@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/krTBitj.png)
 
-Welcome to the SocksCrops wiki!
+Welcome to Sock's Crops Wiki!
 
 _(**TODO**:Add a better flavor intro)_
 
@@ -34,7 +34,6 @@ Sock's Crops overhauls and adds various crops:
 * Bamboo
 * Grapes
 * Apple Tree
-
 
 # Install Guide
 _Desc here..._
