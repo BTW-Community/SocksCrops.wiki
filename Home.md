@@ -8,7 +8,7 @@ Here you'll be able to find all the information you need about Sock's Crops. If 
 
 ## [Nutrition](https://github.com/BTW-Community/SocksCrops/wiki/Nutrition)
 Plants need Nutrition and dirt provides this, but beware as dirt will lose nutrition over time!
-Maybe there is a way to regenerate your depleted dirt?
+Maybe there is a way to regenerate the lost nutrition?
 
 _Short Desc here..._
 
