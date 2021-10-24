@@ -85,6 +85,10 @@ When the farmland reaches Level 0 plant growth will be very slow. It is recommen
 | align="center" | 0.5
 |}
 
+=== Dunged Farmland ===
+You can apply Dung to Farmland at any Nutrition Level. Dunged Farmland will prevent the farmland to lose Nutrition as the plant used the dung.
+Fertilized Farmland cannot have dung applied to it.
+
 == Coarse Dirt==
 {| class="wikitable" align="center"
 !colspan="3"|Coarse Dirt
