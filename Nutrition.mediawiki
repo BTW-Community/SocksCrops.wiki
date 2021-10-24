@@ -1,0 +1,28 @@
+{| class="wikitable" align="center"
+!colspan="5"|Nutrition
+|-
+|
+|colspan="1" align="center"|
+<img src="https://sargunster.com/btw/images/9/99/ItemHemp.png" alt="Hemp">
+|colspan="1" align="center"|
+<img src="https://sargunster.com/btw/images/9/99/ItemHemp.png" alt="Hemp">
+|colspan="1" align="center"|
+<img src="https://sargunster.com/btw/images/9/99/ItemHemp.png" alt="Hemp">
+|colspan="1" align="center"|
+<img src="https://sargunster.com/btw/images/9/99/ItemHemp.png" alt="Hemp">
+|-
+|colspan="1"|'''Block'''
+!colspan="1"|''Grass''
+!colspan="1"|''Grass''
+!colspan="1"|''Grass''
+!colspan="1"|''Grass''
+|-
+|colspan="1"|'''Stackable'''
+!colspan="4"|''Yes (64)''
+|-
+|colspan="1"|'''ID'''
+!colspan="1"|''2500''
+!colspan="1"|''2500''
+!colspan="1"|''2500''
+!colspan="1"|''2500''
+|}
