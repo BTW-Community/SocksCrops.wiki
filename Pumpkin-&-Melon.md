@@ -53,7 +53,173 @@ Pumpkins can be use to bake a lovely pumpkin pie or use it's seeds to grow anoth
 Melon can be turned into slices and eaten. And melon seeds to grow new plant.
 
 ## Crafting
-crafting grid here
+<!-- Main -->
+<table>
+<thead>
+
+<tr>
+<th><b>Name</b></th>
+<th><b>Ingredients</b></th>
+<th><b>Input » Output </b></th>
+</tr>
+
+</thead>
+<tbody>
+
+<tr>
+<td align="center">Melon Slices</td>
+<td align="center">Melon</td>
+<td align="center">
+
+<!-- Crafting 4x4-->
+<table>
+<tbody>
+<tr>
+<td>
+
+<!-- 4x4 Grid-->
+<table>
+<tbody>
+
+<tr>
+<th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+</tr>
+
+<tr>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+</tr>
+
+<tr>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+</tr>
+<tr>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+</tr>
+
+</tbody>
+</table>
+<!-- END 3x3 Grid-->
+
+</td>
+
+<td> >> </td>
+
+<th><img src="http://sargunster.com/btw/images/e/ee/Grid_Melon_%28Slice%29.png"></img>5</th>
+
+</tr>
+</tbody>
+</table> 
+<!-- END Crafting 4x4-->
+
+</tr>
+
+<tr>
+<td align="center">Melon Slices</td>
+<td align="center">Melon</td>
+<td align="center">
+
+<!-- Crafting 3x3-->
+<table>
+<tbody>
+<tr>
+<td>
+
+<!-- 3x3 Grid-->
+<table>
+<tbody>
+
+<tr>
+<th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+</tr>
+
+<tr>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+</tr>
+
+<tr>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+</tr>
+
+</tbody>
+</table>
+<!-- END 3x3 Grid-->
+
+</td>
+
+<td> >> </td>
+
+<th><img src="http://sargunster.com/btw/images/e/ee/Grid_Melon_%28Slice%29.png"></img>5</th>
+
+</tr>
+</tbody>
+</table> 
+<!-- END Crafting 3x3-->
+
+</tr>
+
+<tr>
+<td align="center">Melon Slices</td>
+<td align="center">Melon</td>
+<td align="center">
+
+<!-- Crafting 2x2-->
+<table>
+<tbody>
+<tr>
+<td>
+
+<!-- 2x2 Grid-->
+<table>
+<tbody>
+
+<tr>
+<th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+</tr>
+
+<tr>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+<th><img src="https://imgur.com/uI65AXa.png"></img></th>
+</tr>
+
+</tbody>
+</table>
+<!-- END 2x2 Grid-->
+
+</td>
+
+<td> >> </td>
+
+<th><img src="http://sargunster.com/btw/images/e/ee/Grid_Melon_%28Slice%29.png"></img>5</th>
+
+</tr>
+</tbody>
+</table> 
+<!-- END Crafting-->
+
+</tr>
+
+</tbody>
+</table>
+<!-- END Main -->
 
 ## Credits
 Textures used are partially modified from Minecraft 1.5.2
