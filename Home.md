@@ -47,19 +47,18 @@ You can now connect rope between two fences
 ## [Crops](https://github.com/BTW-Community/SocksCrops/wiki/Crops)
 Sock's Crops overhauls and adds various crops:
 ### Wild Crops
-* Wild Carrot
-* Sweet Potato
-* Wild Rice
+* Wild Carrot :carrot:
+* Sweet Potato :sweet_potato:
+* Wild Rice :ear_of_rice:
 ### Domesticated Crops
-* Carrot
-* Potato
-* Wheat
+* Carrot :carrot:
+* Potato :potato:
 ### Other Crops
-* [Pumpkin](https://github.com/BTW-Community/SocksCrops/wiki/Pumpkin-&-Melon)
-* [Melon](https://github.com/BTW-Community/SocksCrops/wiki/Pumpkin-&-Melon)
-* [Bamboo](https://github.com/BTW-Community/SocksCrops/wiki/Bamboo)
-* Grapes
-* Apple Tree
+* [Pumpkin](https://github.com/BTW-Community/SocksCrops/wiki/Pumpkin-&-Melon):jack_o_lantern:
+* [Melon](https://github.com/BTW-Community/SocksCrops/wiki/Pumpkin-&-Melon) :watermelon:
+* [Bamboo](https://github.com/BTW-Community/SocksCrops/wiki/Bamboo) :bamboo:
+* Grapes :grapes:
+* Apple Tree :apple:
 
 ## Install Guide
 _Desc here..._
