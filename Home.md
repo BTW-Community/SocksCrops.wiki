@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/krTBitj.png)
 
-<table align="right">
+<table>
 <thead>
 <tr>
 <th colspan="2"><b>Sock's Crops</b></th>
@@ -26,7 +26,7 @@
 </tbody>
 </table>
 
-Welcome to Sock's Crops Wiki!
+## Welcome to Sock's Crops Wiki!
 
 _(**TODO**:Add a better flavor intro)_
 
@@ -61,8 +61,8 @@ Sock's Crops overhauls and adds various crops:
 * Grapes
 * Apple Tree
 
-# Install Guide
+## Install Guide
 _Desc here..._
 
-# Credits
+## Credits
 _Desc here..._
