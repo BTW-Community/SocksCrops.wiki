@@ -42,5 +42,24 @@ Infinitely burning tiki torches are crafted with Nether coal and two bamboo vert
 
 ## Crafting
 Crafting grid and desc here
+
+<table align="center">
+
+<thead>
+<tr>
+<th><b>Name</b></th>
+<th><b>Ingredients</b></th>
+<th><b>Input » Output </b></th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<tdalign="center">Axle </td>
+</tr>
+
+</tbody>
+</table>
+
 ## Credits
 Textures used are from Minecraft 1.17
