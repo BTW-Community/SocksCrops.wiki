@@ -1,5 +1,31 @@
 ![](https://i.imgur.com/krTBitj.png)
 
+<table align="right">
+<thead>
+<tr>
+<th colspan="2"><b>Sock's Crops</b></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>Latest Version</b></td>
+<td align="center" >0.0.dev</td>
+</tr>
+<tr >
+<td><b>Release Date</b></td>
+<td align="center">N/A</td>
+</tr>
+<tr >
+<td><b>BTW Version</b></td>
+<td align="center">CE v1.2.x</td>
+</tr>
+<tr >
+<td><b>BTW Forum Thread</b></td>
+<td align="center">BTW Forums</td>
+</tr>
+</tbody>
+</table>
+
 Welcome to Sock's Crops Wiki!
 
 _(**TODO**:Add a better flavor intro)_
@@ -31,7 +57,7 @@ Sock's Crops overhauls and adds various crops:
 ### Other Crops
 * Pumpkin
 * Melon
-* Bamboo
+* [Bamboo](https://github.com/BTW-Community/SocksCrops/wiki/Bamboo)
 * Grapes
 * Apple Tree
 
