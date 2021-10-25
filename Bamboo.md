@@ -43,7 +43,7 @@ Infinitely burning tiki torches are crafted with Nether coal and two bamboo vert
 ## Crafting
 Crafting grid and desc here
 
-<table align="center">
+<table>
 
 <thead>
 <tr>
@@ -55,7 +55,38 @@ Crafting grid and desc here
 <tbody>
 
 <tr>
-<tdalign="center">Axle </td>
+<td align="center">Axle </td>
+<td align="center">Wooden Plank or Wooden Moulding, Rope</td>
+<td align="center">
+
+<table>
+
+<tbody>
+
+<tr>
+<th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
+<th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
+<th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
+</tr>
+
+<tr>
+<th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
+<th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
+<th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
+<th>>></th>
+<th><img src="http://sargunster.com/btw/images/e/ee/Grid_Melon_%28Slice%29.png">5</img></th>
+</tr>
+
+<tr>
+<th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
+<th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
+<th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
+</tr>
+
+</tbody>
+</table>
+
+</td>
 </tr>
 
 </tbody>
