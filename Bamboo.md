@@ -43,14 +43,16 @@ Infinitely burning tiki torches are crafted with Nether coal and two bamboo vert
 ## Crafting
 Crafting grid and desc here
 
+<!-- Main -->
 <table>
-
 <thead>
+
 <tr>
 <th><b>Name</b></th>
 <th><b>Ingredients</b></th>
 <th><b>Input » Output </b></th>
 </tr>
+
 </thead>
 <tbody>
 
@@ -59,8 +61,14 @@ Crafting grid and desc here
 <td align="center">Wooden Plank or Wooden Moulding, Rope</td>
 <td align="center">
 
+<!-- Crafting-->
 <table>
+<tbody>
+<tr>
+<td>
 
+<!-- 3x3 Grid-->
+<table>
 <tbody>
 
 <tr>
@@ -73,8 +81,6 @@ Crafting grid and desc here
 <th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
 <th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
 <th><img src="http://sargunster.com/btw/images/e/ec/Grid_Melon.png"></img></th>
-<th>>></th>
-<th><img src="http://sargunster.com/btw/images/e/ee/Grid_Melon_%28Slice%29.png">5</img></th>
 </tr>
 
 <tr>
@@ -85,12 +91,23 @@ Crafting grid and desc here
 
 </tbody>
 </table>
+<!-- END 3x3 Grid-->
 
 </td>
+
+
+<td> >> </td>
+
+<th><img src="http://sargunster.com/btw/images/e/ee/Grid_Melon_%28Slice%29.png"></img>5</th>
+
 </tr>
+</tbody>
+</table> 
+<!-- END Crafting-->
 
 </tbody>
 </table>
+<!-- END Main -->
 
 ## Credits
 Textures used are from Minecraft 1.17
