@@ -25,9 +25,11 @@
 </table>
 
 ## Cultivation
-Bamboo can be found in your local jungle. You need to use an axe to chop down bamboo. To cultivate bamboo further use shears on the bamboo root to get a Bamboo shoot. This won't break the root, but you won't be able to harvest the root again. 
+Bamboo can be found in your local jungle. You need to use an axe to chop down bamboo. To cultivate bamboo further use shears on the bamboo root to get a Bamboo shoot. This won't break the root, but you won't be able to harvest the root again. This will also sterilize this bamboo plant, which means it will remain at it's height and won't grow higher.
 
 Plant a Bamboo shoot to grow a new bamboo plant. While the shoot is growing it has a chance to either grow or spread shoots to nearby blocks (similar to mushrooms). Also in this growing phase you can harvest these shoots with shears to get a Bamboo shoot. Punching or using an axe removes them.
+
+Bamboo can grow to a max height between 8 and 16.
 
 
 | ![Bamboo Growth Stages](https://imgur.com/wksdK97.png)
