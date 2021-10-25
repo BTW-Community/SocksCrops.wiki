@@ -55,8 +55,8 @@ Sock's Crops overhauls and adds various crops:
 * Potato
 * Wheat
 ### Other Crops
-* Pumpkin
-* Melon
+* [Pumpkin](https://github.com/BTW-Community/SocksCrops/wiki/Pumpkin-&-Melon)
+* [Melon](https://github.com/BTW-Community/SocksCrops/wiki/Pumpkin-&-Melon)
 * [Bamboo](https://github.com/BTW-Community/SocksCrops/wiki/Bamboo)
 * Grapes
 * Apple Tree
