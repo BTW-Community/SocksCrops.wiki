@@ -54,7 +54,7 @@ Sock's Crops overhauls and adds various crops:
 * Carrot :carrot:
 * Potato :potato:
 ### Other Crops
-* [Pumpkin](https://github.com/BTW-Community/SocksCrops/wiki/Pumpkin-&-Melon):jack_o_lantern:
+* [Pumpkin](https://github.com/BTW-Community/SocksCrops/wiki/Pumpkin-&-Melon) :jack_o_lantern:
 * [Melon](https://github.com/BTW-Community/SocksCrops/wiki/Pumpkin-&-Melon) :watermelon:
 * [Bamboo](https://github.com/BTW-Community/SocksCrops/wiki/Bamboo) :bamboo:
 * Grapes :grapes:
