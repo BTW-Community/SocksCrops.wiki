@@ -13,18 +13,24 @@
 <tbody>
 <tr>
 <th></th>
-<td colspan="1" align="center"><img src="http://sargunster.com/btw/images/c/c0/Item_Pumpkin.png"</td>
-<td colspan="1" align="center"><img src="http://sargunster.com/btw/images/9/97/Item_Melon.png"</td>
-<td colspan="1" align="center"><img src="http://sargunster.com/btw/images/9/97/Item_Melon.png"</td>
+<td colspan="1" align="center"><img src="https://i.imgur.com/NL4SHMG.gif"</td>
+<td colspan="1" align="center"><img src="https://i.imgur.com/2POOnBY.gif"</td>
+<td colspan="1" align="center"><img src="https://i.imgur.com/cc3zBSU.gif</td>
 </tr>
 <tr>
-<td colspan="4" align="center" ><i>Grass Texture pictured above as seen in Plains. Other biomes may vary the color based on the biome's grass color.</i></td>
+<td colspan="3" align="center" ><i>Grass Texture pictured above as seen in Plains. Other biomes may vary the color based on the biome's grass color.</i></td>
 </tr>
 <tr>
 <td><b>Block</b></td>
 <td colspan="1" align="center" >Grass</td>
 <td colspan="1" align="center" >Dirt</td>
 <td colspan="1" align="center" >Loose Dirt</td>
+</tr>
+<tr>
+<td><b>Block ID</b></td>
+<td colspan="1" align="center" >26xx</td>
+<td colspan="1" align="center" >26xx</td>
+<td colspan="1" align="center" >26xx</td>
 </tr>
 <tr >
 <td><b>Stackable</b></td>
@@ -33,12 +39,6 @@
 <tr >
 <td><b>Harvest Tool</b></td>
 <td colspan="3" align="center">Shovel</td>
-</tr>
-<tr>
-<td><b>Block ID</b></td>
-<td colspan="1" align="center" >26xx</td>
-<td colspan="1" align="center" >26xx</td>
-<td colspan="1" align="center" >26xx</td>
 </tr>
 </tbody>
 </table>
@@ -53,19 +53,18 @@ If Grass has a low Nutrition Level it will try to regain some during the Night.
 <table align="center">
 <thead>
 <tr>
-<th colspan="4"><b>Farmland</b></th>
+<th colspan="4"><b>Farmland Dry</b></th>
 </tr>
 </thead>
 <tbody>
-
 <tr>
 <th></th>
-<td colspan="1" align="center"><img src="http://sargunster.com/btw/images/c/c0/Item_Pumpkin.png"</td>
-<td colspan="1" align="center"><img src="http://sargunster.com/btw/images/9/97/Item_Melon.png"</td>
-<td colspan="1" align="center"><img src="http://sargunster.com/btw/images/9/97/Item_Melon.png"</td>
+<td colspan="1" align="center"><img src="https://i.imgur.com/toIUl9g.gif"</td>
+<td colspan="1" align="center"><img src="https://i.imgur.com/zKwdit1.gif"</td>
+<td colspan="1" align="center"><img src="https://i.imgur.com/0rlI5pe.gif"</td>
 </tr>
 <tr>
-<td><b>Fertilizer Dry</b></td>
+<td><b>Fertilizer</b></td>
 <td colspan="1" align="center" >None</td>
 <td colspan="1" align="center" >Bonemeal</td>
 <td colspan="1" align="center" >Dung</td>
@@ -76,15 +75,21 @@ If Grass has a low Nutrition Level it will try to regain some during the Night.
 <td colspan="1" align="center" >26xx</td>
 <td colspan="1" align="center" >26xx</td>
 </tr>
-
+</tbody>
+<thead>
+<tr>
+<th colspan="4"><b>Farmland Wet</b></th>
+</tr>
+</thead>
+<tbody>
 <tr>
 <th></th>
-<td colspan="1" align="center"><img src="http://sargunster.com/btw/images/c/c0/Item_Pumpkin.png"</td>
-<td colspan="1" align="center"><img src="http://sargunster.com/btw/images/9/97/Item_Melon.png"</td>
-<td colspan="1" align="center"><img src="http://sargunster.com/btw/images/9/97/Item_Melon.png"</td>
+<td colspan="1" align="center"><img src="https://i.imgur.com/hPxJcMN.gif"</td>
+<td colspan="1" align="center"><img src="https://i.imgur.com/KrERyL0.gif"</td>
+<td colspan="1" align="center"><img src="https://i.imgur.com/OSqZE3a.gif"</td>
 </tr>
 <tr>
-<td><b>Fertilizer Wet</b></td>
+<td><b>Fertilizer</b></td>
 <td colspan="1" align="center" >None</td>
 <td colspan="1" align="center" >Bonemeal</td>
 <td colspan="1" align="center" >Dung</td>
@@ -109,7 +114,9 @@ Every time a plant grows fully the farmland goes down one Nutrition Level. Each 
 
 When the farmland reaches Level 0 plant growth will be very slow. It is recommended to let your farmland be empty and allow weeds to take over the farmland and let the grass spread to regain Nutrition over time. 
 
-<table align="left">
+## Fertilizers
+
+<table>
 <thead>
 <tr>
 <th colspan="1"><b>Nutrition</b></th>
@@ -140,8 +147,6 @@ When the farmland reaches Level 0 plant growth will be very slow. It is recommen
 </tr>
 </tbody>
 </table>
-
-## Fertilizers
 
 You can apply Fertilizers (like Dung or Bonemeal) to Farmland at any Nutrition Level either by right clicking or dropping the Fertilizer on the Farmland.
 
