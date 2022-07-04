@@ -13,12 +13,12 @@
 <tbody>
 <tr>
 <th></th>
-<td colspan="1" align="center"><img src="https://i.imgur.com/NL4SHMG.gif"</td>
-<td colspan="1" align="center"><img src="https://i.imgur.com/2POOnBY.gif"</td>
-<td colspan="1" align="center"><img src="https://i.imgur.com/cc3zBSU.gif"</td>
+<td colspan="1" align="center" width="25%"><img src="https://i.imgur.com/NL4SHMG.gif"</td>
+<td colspan="1" align="center" width="25%"><img src="https://i.imgur.com/2POOnBY.gif"</td>
+<td colspan="1" align="center" width="25%"><img src="https://i.imgur.com/cc3zBSU.gif"</td>
 </tr>
 <tr>
-<td colspan="1" align="center"></td>
+<td colspan="1" align="center" width="25%"></td>
 <td colspan="3" align="center" ><i>Grass Texture pictured above as seen in Plains. Other biomes may vary the color based on the biome's grass color.</i></td>
 </tr>
 <tr>
@@ -60,9 +60,9 @@ If Grass has a low Nutrition Level it will try to regain some during the Night.
 <tbody>
 <tr>
 <th></th>
-<td colspan="1" align="center"><img src="https://i.imgur.com/toIUl9g.gif"</td>
-<td colspan="1" align="center"><img src="https://i.imgur.com/zKwdit1.gif"</td>
-<td colspan="1" align="center"><img src="https://i.imgur.com/0rlI5pe.gif"</td>
+<td colspan="1" align="center" width="25%"><img src="https://i.imgur.com/toIUl9g.gif"</td>
+<td colspan="1" align="center" width="25%"><img src="https://i.imgur.com/zKwdit1.gif"</td>
+<td colspan="1" align="center" width="25%"><img src="https://i.imgur.com/0rlI5pe.gif"</td>
 </tr>
 <tr>
 <td><b>Fertilizer</b></td>
@@ -120,9 +120,9 @@ When the farmland reaches Level 0 plant growth will be very slow. It is recommen
 <table>
 <thead>
 <tr>
-<th colspan="1"><b>Nutrition</b></th>
-<th colspan="1"><b>Base Growth Multiplier</b></th>
-<th colspan="1"><b>Bonemeal Growth Multiplier</b></th>
+<th colspan="1" width="33%"><b>Nutrition</b></th>
+<th colspan="1" width="33%"><b>Base Growth Multiplier</b></th>
+<th colspan="1" width="33%"><b>Bonemeal Growth Multiplier</b></th>
 </tr>
 </thead>
 <tbody>
