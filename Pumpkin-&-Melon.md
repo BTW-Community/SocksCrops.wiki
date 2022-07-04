@@ -31,9 +31,9 @@
 </tbody>
 </table>
 
-[](https://i.imgur.com/Az9cXjs.png)
-
 Pumpkins and Melon can be found the world as you are already used to. But this mod changes the crop mechancis completely.
+
+![](https://i.imgur.com/Az9cXjs.png)
 
 ## Cultivation
 Plant a seed on farmland. This seed will grow into the Stem.
