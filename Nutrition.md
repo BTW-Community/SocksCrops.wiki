@@ -13,13 +13,9 @@
 <tbody>
 <tr>
 <th></th>
-<td colspan="1" align="center" width="25%"><img width="100px" src="https://i.imgur.com/NL4SHMG.gif"</td>
-<td colspan="1" align="center" width="25%"><img width="100px" src="https://i.imgur.com/2POOnBY.gif"</td>
-<td colspan="1" align="center" width="25%"><img width="100px" src="https://i.imgur.com/cc3zBSU.gif"</td>
-</tr>
-<tr>
-<td colspan="1" align="center" width="25%"></td>
-<td colspan="3" align="center" ><i>Grass Texture pictured above as seen in Plains. Other biomes may vary the color based on the biome's grass color.</i></td>
+<td colspan="1" align="center"><img width="100px" src="https://i.imgur.com/NL4SHMG.gif"</td>
+<td colspan="1" align="center"><img width="100px" src="https://i.imgur.com/2POOnBY.gif"</td>
+<td colspan="1" align="center"><img width="100px" src="https://i.imgur.com/cc3zBSU.gif"</td>
 </tr>
 <tr>
 <td><b>Block</b></td>
@@ -43,6 +39,8 @@
 </tr>
 </tbody>
 </table>
+
+> _Grass Texture pictured above as seen in Plains. Other biomes may vary the color based on the biome's grass color_
 
 Dirt and it's respective blocks have a new propety: Nutrition. There are 4 different Stages, from full to nearly empty.
 
