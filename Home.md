@@ -47,8 +47,12 @@ Here you'll be able to find all the information you need about Sock's Crops. If 
 Plants need Nutrition and dirt provides this, but beware as dirt will lose nutrition over time!
 Maybe there is a way to regenerate the lost nutrition?
 
+![](https://i.imgur.com/EkxBLq2.png)
+
 ### [Hügel Kultur (Hill Culture)](https://github.com/BTW-Community/SocksCrops/wiki/Hill_Culture)
 Inspired by hill culture farmland adjacent to stumps can now keep their hydration, even if no water is near.
+
+![](https://i.imgur.com/SPIQh3N.png)
 
 ## Decorative Plants
 <table>
