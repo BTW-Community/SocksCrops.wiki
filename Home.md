@@ -142,7 +142,9 @@ Sock's Crops overhauls and adds various crops:
 </table>
 
 ## Install Guide
-_Desc here..._
+Install just like BTW. You can follow BTW's guide [here](https://github.com/BTW-Community/BTW-Public/wiki/Installation-(MultiMC)).
 
 ## Credits
-_Desc here..._
+- The BTW Community
+- The BTW CE Team for their great work
+- Inspiration from [Vintage Story](https://www.vintagestory.at), [Growthcraft/Rustic](https://github.com/GrowthcraftCE/), [Farmer's Delight](https://github.com/vectorwing/FarmersDelight) and [Create](https://github.com/Creators-of-Create/Create)
