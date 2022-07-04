@@ -3,7 +3,7 @@
 
 ***
 
-![](https://i.imgur.com/krTBitj.png)
+![](https://i.imgur.com/9JYyqip.png)
 
 <table>
 <thead>
