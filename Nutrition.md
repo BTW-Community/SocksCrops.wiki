@@ -13,9 +13,9 @@
 <tbody>
 <tr>
 <th></th>
-<td colspan="1" align="center"><img width="100px" src="https://i.imgur.com/NL4SHMG.gif"</td>
-<td colspan="1" align="center"><img width="100px" src="https://i.imgur.com/2POOnBY.gif"</td>
-<td colspan="1" align="center"><img width="100px" src="https://i.imgur.com/cc3zBSU.gif"</td>
+<td colspan="1" align="center"><img width="80px" src="https://i.imgur.com/NL4SHMG.gif"</td>
+<td colspan="1" align="center"><img width="80px" src="https://i.imgur.com/2POOnBY.gif"</td>
+<td colspan="1" align="center"><img width="80px" src="https://i.imgur.com/cc3zBSU.gif"</td>
 </tr>
 <tr>
 <td><b>Block</b></td>
@@ -58,13 +58,13 @@ If Grass has a low Nutrition Level it will try to regain some during the Night.
 <tbody>
 <tr>
 <th></th>
-<td colspan="1" align="center" width="25%"><img width="100px" src="https://i.imgur.com/toIUl9g.gif"</td>
-<td colspan="1" align="center" width="25%"><img width="100px" src="https://i.imgur.com/zKwdit1.gif"</td>
-<td colspan="1" align="center" width="25%"><img width="100px" src="https://i.imgur.com/0rlI5pe.gif"</td>
+<td colspan="1" align="center" width="100px"><img width="80px" src="https://i.imgur.com/toIUl9g.gif"</td>
+<td colspan="1" align="center" width="100px"><img width="80px" src="https://i.imgur.com/zKwdit1.gif"</td>
+<td colspan="1" align="center" width="100px"><img width="80px" src="https://i.imgur.com/0rlI5pe.gif"</td>
 </tr>
 <tr>
 <td><b>Fertilizer</b></td>
-<td colspan="1" align="center" >None</td>
+<td colspan="1" align="center">None</td>
 <td colspan="1" align="center" >Bonemeal</td>
 <td colspan="1" align="center" >Dung</td>
 </tr>
