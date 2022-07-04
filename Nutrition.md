@@ -18,6 +18,7 @@
 <td colspan="1" align="center"><img src="https://i.imgur.com/cc3zBSU.gif"</td>
 </tr>
 <tr>
+<td colspan="1" align="center"></td>
 <td colspan="3" align="center" ><i>Grass Texture pictured above as seen in Plains. Other biomes may vary the color based on the biome's grass color.</i></td>
 </tr>
 <tr>
