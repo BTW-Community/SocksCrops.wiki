@@ -182,6 +182,3 @@ They can be embedded in soft blocks for storage.
 # Uses
 ## Crafting
 None yet.
-
-## Harvesting
-
