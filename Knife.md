@@ -144,7 +144,7 @@ They can be embedded in soft blocks for storage.
         </tr>
         <tr>
             <td align="center"><b>Steel Knife</b></td>
-            <td align="center"><a href="https://wiki.btwce.com/index.php?title=Soulforged_Steel">Soulforged Steel</a>, <br><a href="https://wiki.btwce.com/index.php?title=Shaft"> Shaft</a></td>
+            <td align="center"><a href="https://wiki.btwce.com/index.php?title=Soulforged_Steel">Soulforged Steel</a>, <br><a href="https://wiki.btwce.com/index.php?title=Shaft"> Haft</a></td>
             <td>
                 <!-- Crafting 2x2-->
                 <table >
